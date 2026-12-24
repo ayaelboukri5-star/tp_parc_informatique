@@ -1,0 +1,7 @@
+Equipement  (abstraite)
+                 ^        ^          ^
+                 |        |          |        (heritage public)
+        PosteTravail   Serveur   EquipementReseau
+
+        ParcInformatique <>---- 0..* Equipement
+        (composition : le parc possede les objets via unique_ptr)
